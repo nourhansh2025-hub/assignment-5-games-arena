@@ -1,0 +1,384 @@
+body{
+ font-family: "Chakra Petch", sans-serif;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+:root{
+    --main-color:#CBFE1C;
+}
+.text-main-color{
+    color: var(--main-color);
+}
+.bg-main-color{
+    background-color: var(--main-color);
+}
+.border-main-color{
+    border-color: var(--main-color)!important;
+}
+
+.navbar-nav .nav-link.active{
+    color: var(--main-color)!important;
+}
+.navbar-nav .nav-link:hover{
+    color: var(--main-color);
+}
+.btn-main-color{
+    color: var(--main-color);
+}
+.navbar .btn ,.header-button .btn1{
+    transition: hover .6s;
+}
+.navbar-nav .nav-link:hover{
+    color: var(--main-color)!important;
+}
+
+.btn {
+   background-color: var(--main-color);
+   color: black;
+}
+.btn-header{
+    color: var(--main-color);
+}
+
+.nav-link{
+    color: white;
+    font-weight: 600;
+}
+.bell:hover , .message:hover{
+cursor: pointer;
+color: var(--main-color);
+}
+ .navbar .btn:hover ,.header-button .btn1:hover ,.btn3:hover{
+ background-color: rgb(119, 147, 17);
+}
+
+ .navbar .btn:after{
+    content: "";
+    position: absolute;
+    background-image:linear-gradient( to right,transparent ,white ,transparent);
+    left: -100%;
+    width: 50%;
+    height: 50%;
+    transition: left .6s;
+}
+.navbar .btn:hover::after{
+    left: 100%;
+}
+.navbar-brand{
+    font-weight: 700;
+}
+
+/*.................................................... navbaar-end.................. */
+
+
+header{
+background-image: linear-gradient(rgba(0,0,0,0.9),rgba(0,0,0,0.9)),url(../image/hero-bg.jpg);
+background-size: cover;
+background-position: center;
+}
+.header-caption h1{
+    font-weight:700;
+    line-height: 75px;
+    font-size: 60px;
+    
+}
+.header-img{
+    width: fit-content;
+    overflow: hidden;
+    
+}
+.head-img img{
+    width: 60%;
+    height: auto;
+}
+.head-img img{
+    width: 600px!important;
+    height: 400px!important;
+    object-fit: cover;
+}
+
+
+.active{
+width: fit-content;
+bottom: -30px;
+left: -10px;
+}
+
+h1,h2{
+   font-family: "Days One", sans-serif;
+} 
+p,.nav-item,span{
+    font-family: "Chakra Petch", sans-serif;
+}
+ .btn2:hover{
+background-color: var(--main-color)!important;
+}
+
+/* header-end ..............................................*/
+
+
+
+.carousel-item  img{
+    width: 33.333333%;
+}
+
+.game-title span.title::after{
+position:absolute;
+content: "";
+top: 50%;
+width: 50px;
+height: 2px;
+background-image: linear-gradient(to left,transparent,var(--main-color));
+left: 100%;
+margin-left: 15px;
+}
+.game-title span.title::before{
+ position:absolute;
+content: "";
+top: 50%;
+width: 50px;
+height: 2px;
+background-image: linear-gradient(to right,transparent,var(--main-color));
+right: 100%;
+margin-right: 15px;   
+}
+
+
+
+.carousel-control-next, .carousel-control-prev{
+    position: static;
+    display: flex;
+}
+
+ .journery{
+    background-color: #1A1A1A;
+ }
+
+.journery   {
+    overflow: hidden;
+    height: 300px;
+
+}
+
+.journery .inner img ,.inner img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.journery::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+
+     border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-top: 20px solid var(--main-color);
+    bottom:  0;
+    right: 0;
+    opacity: 0;
+    transition: transform .2s;
+
+}
+.journery::before{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+     border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-top: 20px solid var(--main-color);
+    top:  0;
+    left: 0; 
+    opacity: 0;
+    transition: transform .3s;
+}
+
+.journery:hover::after {
+    transform: translate(-15px,-15px);
+    opacity: 1;
+}
+.journery:hover::before{
+transform: translate(15px,15px);
+opacity: 1;
+}
+.journery:hover{
+    border-color: #CBFE1C!important;
+}
+.journery:hover .Game{
+    background-color: var(--main-color);
+        color: black;
+
+}
+.journery-section::after{
+    content: "";
+    position: absolute;
+    width: 50%;
+    height: 3px;
+    left: 250px;
+    margin: 30px auto;
+    background-image:linear-gradient(to right,transparent,var(--main-color));
+}
+/* ...........................................................journery end */
+
+ .images img ,.s-images img{
+    width: 100px;
+    height: 100px;
+} 
+
+.images{
+    animation: move 15s linear infinite;
+}
+@keyframes move{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+} 
+
+.s-images{
+    animation: movereverse 12s linear infinite;
+}
+@keyframes movereverse{
+    from{
+        transform: translateX(-50%);
+    }
+    to{
+        transform: translateY(0%);
+    }
+}
+.bg-game{
+    background-image: linear-gradient(to left,transparent,var(--main-color))!important ;
+
+}
+
+
+.info{
+    transform: rotate(90deg);
+    margin-left: 10px;
+}
+
+
+.inner img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.team-card::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: grayscale(1) brightness(100%);
+    transition: height 1s;
+}
+.team-card:hover::after{
+    height: 0;
+}
+.border-touch{
+    width: 60px!important;
+    height: 60px!important;
+    
+}
+.touch,.active{
+    background-color: #0F1624;
+}
+.p-card, input,textarea ,select{
+    background-color: #1E2939!important;
+}
+.parent-card{
+    background-image: linear-gradient(to left,#4CE46B,#B2F83E) ;
+}
+
+.left ,.right{
+    width: 48%;
+}
+.icons{
+    width: 40px;
+    height: 40px;
+}
+::placeholder,select{
+    color: #888!important;
+    opacity: 1!important;
+}
+input:hover ,textarea:hover ,select:hover{
+    color: white!important;
+    border-color: var(--main-color)!important;
+}
+/* ............................................................................. */
+
+
+.footer-end:hover{
+    color: var(--main-color)!important;
+}
+.carousel-item img {
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+.card-info{
+    position: absolute;
+    inset: 0;
+    padding: 20px;
+    opacity: 0;
+}
+.game-card:hover .card-info{
+    opacity: 1;
+}
+
+.card-info p{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 100;
+}
+.game-card::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(to top,var(--main-color),transparent);
+    opacity: 0;
+    z-index: 1;
+}
+.game-card:hover::before{
+opacity: 1;
+}
+.game-card:hover{
+    background-color: var(--main-color)!important;
+}
+.btn4,.btn5{
+    border-color: #28313F!important;
+    background-color: #0B0E13;
+    color: gray;
+    transition: hover .3s;
+}
+.btn4:hover ,.btn5:hover{
+    color: var(--main-color);}
+
+
+    .btn4:hover , .btn5:hover{
+    border-color: var(--main-color)!important;
+    }
+    .game-card:hover   {
+        border-color: var(--main-color)!important;
+    }
+    .mobile,.tablet{
+        display: none;
+    }
